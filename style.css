@@ -1,0 +1,259 @@
+@font-face {
+  font-family: roboto;
+  src: url(/ZRESOURCES/WEB_FONTS/Roboto/Roboto-VariableFont_wdth\,wght.ttf);
+}
+
+body {
+  padding: 50px 15px 0 80px;
+  margin: 0;
+  box-sizing: border-box;
+}
+main {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+h4 {
+  font-size: 11px;
+  display: inline-block;
+  margin: 0;
+  margin-top: 12px;
+}
+article {
+  margin: 10px 10px 20px 10px;
+  display: grid;
+}
+p {
+  margin: 0;
+}
+.cursor {
+  cursor: pointer;
+}
+
+/*Beginning Of The Header Section*/
+header {
+  position: fixed;
+  background-color: white;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.left-section,
+.right-section {
+  display: flex;
+  margin: 10px;
+}
+.middle-section {
+  display: flex;
+  width: 50%;
+}
+.ham-menu {
+  width: 20px;
+  color: rgb(198, 198, 198);
+  cursor: pointer;
+  margin-left: 15px;
+}
+.youtube-logo {
+  width: 100px;
+  margin-left: 30px;
+}
+
+.search-box {
+  margin: auto 0 auto auto;
+  width: 70%;
+  min-width: 100px;
+  padding: 7px;
+  border-radius: 2px;
+  border: 1px solid rgb(198, 198, 198);
+  box-shadow: 0 0 2px rgb(198, 198, 198);
+  outline: none;
+  font-weight: 500;
+}
+.search-box::placeholder {
+  font-family: roboto;
+  font-weight: 500;
+}
+.search-btn {
+  width: 20px;
+  border: 1px solid rgb(198, 198, 198);
+  width: 50px;
+  height: 30px;
+  border-radius: 2px;
+  box-shadow: 0 0 2px rgb(198, 198, 198);
+  background-color: rgb(245, 245, 245);
+  margin-left: -1px;
+  cursor: pointer;
+  position: relative;
+}
+.voice-search-btn {
+  width: 20px;
+  padding: 5px;
+  height: 20px;
+  margin-left: 10px;
+  border-radius: 15px;
+  background-color: rgb(245, 245, 245);
+  cursor: pointer;
+}
+.right-section img {
+  width: 20px;
+  margin-left: 20px;
+  cursor: pointer;
+}
+.badge p {
+  color: white;
+  font-family: roboto;
+  font-weight: bold;
+  font-size: 12px;
+  text-align: center;
+  position: absolute;
+  top: 12px;
+  background-color: rgb(170, 12, 12);
+  padding: 0 4px;
+  border-radius: 100%;
+  right: 45px;
+  cursor: pointer;
+}
+/*End Of The Header Section*/
+
+/*Beginning Of The Side-Bar Section*/
+.side-bar {
+  position: fixed;
+  left: 0;
+  background-color: white;
+  display: inline-block;
+  flex-direction: row;
+  align-items: center;
+  font-family: roboto;
+  font-weight: 550;
+  font-size: 10px;
+}
+figure {
+  display: block;
+  height: 57px;
+  margin: 0;
+  text-align: center;
+}
+.home-btn {
+  width: 20px;
+  margin: 10px auto 0 auto;
+}
+.explore-btn {
+  width: 20px;
+  margin: 10px auto 0 auto;
+}
+.subscribe-btn {
+  width: 20px;
+  margin: 10px auto 0 auto;
+}
+.originals-btn {
+  width: 20px;
+  margin: 10px auto 0 auto;
+}
+.music-btn {
+  width: 20px;
+  margin: 10px auto 0 auto;
+}
+.library-btn {
+  width: 20px;
+  margin: 10px auto 0 auto;
+}
+figure:hover {
+  background-color: rgb(230, 230, 230);
+}
+/*End Of The Side-Bar Section*/
+
+/*Beginning Of The Main Section*/
+.main-section {
+  border-top: 1px solid rgb(230, 230, 230);
+  font-family: roboto;
+  font-size: 12px;
+  display: inline-block;
+  grid-template-columns: repeat(3, 1fr);
+  background-color: rgb(245, 245, 245);
+}
+.about-channel {
+  display: flex;
+}
+.thumbnail {
+  width: 100%;
+}
+.pic-1 {
+  width: 40px;
+  height: 40px;
+  border-radius: 20px;
+  margin: 10px;
+}
+.text {
+  margin-top: 15px;
+}
+.pic {
+  display: inline-block;
+}
+.stamp {
+  position: relative;
+}
+.stamp p {
+  font-family: roboto;
+  font-weight: bold;
+  font-size: 10px;
+  position: absolute;
+  bottom: 10px;
+  right: 7px;
+  color: white;
+  background-color: black;
+  border-radius: 2px;
+  padding: 3px;
+}
+/*End Of The Main Section*/
+
+/* Media Queries*/
+@media (max-width: 1200px) {
+  main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 780px) {
+  main {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 600px) {
+  main {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+  .side-bar {
+    position: fixed;
+    bottom: 0;
+    background-color: white;
+    z-index: 100;
+    font-family: roboto;
+    font-weight: 550;
+    font-size: 10px;
+    width: 100%;
+  }
+  .side-bar section {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+  }
+  figure {
+    display: inline-block;
+    height: 57px;
+    margin-left: 30px;
+    text-align: center;
+  }
+  body {
+    padding-left: 10px;
+    .none {
+      display: none;
+    }
+  }
+}
